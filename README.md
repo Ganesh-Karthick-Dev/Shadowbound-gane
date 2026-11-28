@@ -1,6 +1,8 @@
-# FaFa Runner
+# Shadowbound
 
-> NOTE: This project is developed based on [Darkness Dungeon](https://github.com/RafaelBarbosatec/darkness_dungeon).
+A dark-fantasy dungeon adventure.
+
+> **Credits:** This project is based on [Darkness Dungeon](https://github.com/RafaelBarbosatec/darkness_dungeon).
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/1d9c72fa-7648-4c1b-b804-fd76c5c3d542/deploy-status)](https://app.netlify.com/sites/fafarunner/deploys)
 [![Test](https://github.com/fafarunner/fafarunner/actions/workflows/test.yml/badge.svg)](https://github.com/fafarunner/fafarunner/actions/workflows/test.yml)
