@@ -5,7 +5,5 @@
             <solid android:color="#090512"/>
         </shape>
     </item>
-    <item android:gravity="center">
-        <drawable android:drawable="@drawable/shadowbound_splash_mark"/>
-    </item>
+    <item android:drawable="@drawable/shadowbound_splash_mark" android:gravity="center"/>
 </layer-list>
