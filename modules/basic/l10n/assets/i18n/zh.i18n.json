@@ -1,35 +1,35 @@
 {
-  "appName": "发发跑酷",
+  "appName": "Shadowbound",
   "menuPage": {
-    "playCap": "开始玩",
+    "playCap": "进入地牢",
     "keyboard": "键盘",
     "joystick": "操纵杆",
-    "loading": "加载中...",
-    "creditsCap": "学分",
-    "hostedOnPrefix": "代码托管在 ",
-    "hostedOnSuffix": " 上.",
-    "version": "版本号: ",
-    "commit": "提交号: "
+    "loading": "正在准备地牢...",
+    "creditsCap": "制作人员",
+    "hostedOnPrefix": "代码托管于 ",
+    "hostedOnSuffix": "。",
+    "version": "版本: ",
+    "commit": "提交: "
   },
   "gamePage": {
-    "talkWizard1": "你好, 我年轻的骑士! \n你在这里做什么?",
-    "talkPlayer1": "你好! \n我被派去营救一个被生活在这些街区的生物绑架的孩子.",
-    "talkWizard2": "嗯……\n我不想打击你, 但你是第五个被派来执行这项任务的骑士. 到目前为止, 没有人活着回来, 他们的尸体像战利品一样挂在墙上.",
-    "talkPlayer2": "别担心我的老人. 从来没有像我这样的骑士!\n我要消灭这里的一切生灵, 救出孩子!",
-    "talkWizard3": "是的, 自信是你最不缺的!\n那就别说我没提醒你!\n祝你好运!",
-    "talkKid1": "救命! 救命!",
-    "talkBoss1": "闭嘴, 你这个令人垂涎欲滴的小东西!\n是时候品尝你柔软的皮肤了! 哈哈哈...",
-    "talkPlayer3": "这次它不会是你讨厌的生物!\n你可怕的日子结束了!",
-    "talkBoss2": "看那个! 另一个自负的骑士认为他可以阻止我! 哈哈哈\n过来!",
-    "talkKid2": "感谢大神!!! \n你成功打败了这个可怕的生物! 非常感谢! \n我什至不知道如何感谢你!",
-    "talkPlayer4": "能为您提供帮助是我的荣幸! 也别着急赏我, 你爹可是答应我一大笔钱来救你的! :-)",
-    "playAgainCap": "再玩一次",
-    "congratulations": "恭喜!",
-    "thanks": "感谢您测试游戏并感受 Flame 和 Bonfire 在构建 2D 游戏中的威力.\n也许我们可以有一个游戏的延续!\n我希望你喜欢!",
-    "doorWithoutKey": "我想我需要一把钥匙才能通过这里!"
+    "talkWizard1": "你好，年轻的骑士！\n是什么让你来到这被诅咒的大厅？",
+    "talkPlayer1": "我来营救被地下生物掳走的孩子。",
+    "talkWizard2": "许多人进入过这片深渊。很少有人回来。他们的命运写在这些墙上。",
+    "talkPlayer2": "我将面对黑暗，带孩子回家。",
+    "talkWizard3": "那么，骑士，坚定你的心。地牢将考验你。",
+    "talkKid1": "救命！有人在吗？",
+    "talkBoss1": "安静，小家伙。你的呼喊很快就会消失。",
+    "talkPlayer3": "你的统治到此为止，怪物！",
+    "talkBoss2": "又一个勇敢的傻瓜闯入我的领地。来吧！",
+    "talkKid2": "你打败了它！谢谢你救了我！",
+    "talkPlayer4": "道路已经畅通。我们离开这里吧。",
+    "playAgainCap": "再次深入",
+    "congratulations": "胜利！",
+    "thanks": "地牢已被征服。你的旅程才刚刚开始。",
+    "doorWithoutKey": "这道封印需要一把钥匙。"
   },
   "hotkeyDialog": {
-    "description": "请点击键盘上的键来设置快捷键"
+    "description": "请按下键盘上的按键以设置快捷键"
   },
   "tray": {
     "settings": "设置",
@@ -41,29 +41,29 @@
   },
   "settings": {
     "shortcutsTitle": "快捷键",
-    "shortcutsDescription": "警告: 暂不支持定义组合键",
-    "shortcutsRegistered": "该键是应用内置键",
-    "shortcutsArrow": "该键已作为方向键使用",
-    "shortcutsUsed": "该键已使用",
+    "shortcutsDescription": "警告：目前不支持定义组合键。",
+    "shortcutsRegistered": "此键是应用内置按键。",
+    "shortcutsArrow": "此键已用作方向键。",
+    "shortcutsUsed": "此键已被使用。",
     "shortcuts": {
       "move": "移动",
       "attack": "攻击",
-      "fire": "开火"
+      "fire": "发射"
     },
     "settingsDialog": {
       "settings": "设置",
       "languages": "语言",
       "themes": {
         "manual": "手动模式",
-        "system": "跟随系统",
+        "system": "自动模式",
         "dark": "深色模式",
         "light": "浅色模式"
       },
-      "themesDescription": "开启后, 将跟随系统打开或关闭深色模式"
+      "themesDescription": "启用后，深色模式将跟随系统设置"
     }
   },
   "locales(map)": {
-    "en": "English",
+    "en": "英语",
     "zh": "中文"
   }
 }
