@@ -28,7 +28,7 @@ class Boss extends SimpleEnemy with SimpleCollision, UseLifeBar {
       );
 
   final Vector2 initPosition;
-  double attack = 40;
+  double attack = 22;
 
   bool addChild = false;
   bool firstSeePlayer = false;
