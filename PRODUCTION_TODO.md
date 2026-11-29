@@ -11,10 +11,10 @@
 - [ ] Add a repeatable release-readiness checklist and keep this file updated.
 
 ## Phase 1 — Product foundation and visual identity
-- [ ] Audit all current source files, packages, fonts, images, audio, and map assets.
+- [x] Inventory current source files, packages, fonts, images, audio, and map assets (initial repository inventory).
 - [ ] Create an asset provenance register: origin, author, license, attribution, commercial-use permission.
 - [ ] Identify and replace any unlicensed or unsuitable assets before commercial release.
-- [ ] Finalize Shadowbound logo, app icon, splash art, palette, typography, and UI style.
+- [ ] Finalize Shadowbound logo, app icon, splash art, palette, typography, and UI style (icon/splash foundation exists; final artwork still pending).
 - [ ] Redesign the main menu for mobile-first dark-fantasy presentation.
 - [ ] Review loading, pause, settings, game-over, and level-complete screens for consistency.
 - [ ] Verify accessibility: readable text, contrast, touch targets, and scalable layouts.
