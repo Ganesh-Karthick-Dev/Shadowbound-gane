@@ -171,7 +171,7 @@ class _GameState extends State<Game>
               ),
               components: [GameController()],
               interface: KnightInterface(),
-              lightingColorGame: Colors.black.withValues(alpha: 0.6),
+              lightingColorGame: Colors.black.withValues(alpha: 0.45),
               backgroundColor: Colors.grey[900],
               cameraConfig: CameraConfig(
                 speed: 3,
