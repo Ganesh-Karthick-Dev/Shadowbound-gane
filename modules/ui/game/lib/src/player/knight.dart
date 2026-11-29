@@ -19,20 +19,20 @@ class Knight extends SimplePlayer with Lighting, SimpleCollision {
         animation: PlayerSpriteSheet.playerAnimations(),
         size: Vector2.all(tileSize),
         position: position,
-        life: 200,
+        life: 300,
         speed: tileSize * 2.5,
       ) {
     setupLighting(
       LightingConfig(
-        radius: width * 1.5,
-        blurBorder: width,
+        radius: width * 1.25,
+        blurBorder: width * 0.75,
         color: Colors.deepOrangeAccent.withValues(alpha: 0.2),
       ),
     );
     setupMovementByJoystick(intensityEnabled: true);
   }
 
-  double attack = 25;
+  double attack = 35;
   double stamina = 100;
   async.Timer? _timerStamina;
   bool containKey = false;
@@ -113,7 +113,7 @@ class Knight extends SimplePlayer with Lighting, SimpleCollision {
       animationRight: GameSpriteSheet.fireBallAttackRight(),
       animationDestroy: GameSpriteSheet.fireBallExplosion(),
       size: Vector2(tileSize * 0.65, tileSize * 0.65),
-      damage: 10,
+      damage: 18,
       speed: speed * 2.5,
       onDestroy: Sounds.explosion,
       collision: RectangleHitbox(
