@@ -19,7 +19,7 @@ class Goblin extends SimpleEnemy with SimpleCollision, UseLifeBar {
       );
 
   final Vector2 initPosition;
-  double attack = 25;
+  double attack = 12;
 
   @override
   Future<void> onLoad() {
