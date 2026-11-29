@@ -7,4 +7,4 @@ List<KeyboardDirectionalKeys> keyboardDirectionalKeys = [
   KeyboardDirectionalKeys.wasd(),
 ];
 
-const githubLink = 'https://github.com/fafarunner/fafarunner';
+const githubLink = 'https://github.com/Ganesh-Karthick-Dev/Shadowbound-gane';
