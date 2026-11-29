@@ -19,7 +19,7 @@ class MiniBoss extends SimpleEnemy with SimpleCollision, UseLifeBar {
       );
 
   final Vector2 initPosition;
-  double attack = 50;
+  double attack = 24;
   bool _seePlayerClose = false;
 
   @override
@@ -98,7 +98,7 @@ class MiniBoss extends SimpleEnemy with SimpleCollision, UseLifeBar {
     simpleAttackMelee(
       size: Vector2.all(tileSize * 0.62),
       damage: attack / 3,
-      interval: 300,
+      interval: 600,
       animationRight: EnemySpriteSheet.enemyAttackEffectRight(),
       execute: Sounds.attackEnemyMelee,
     );
