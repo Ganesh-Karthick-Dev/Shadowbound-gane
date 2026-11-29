@@ -19,7 +19,7 @@ class Imp extends SimpleEnemy with SimpleCollision, UseLifeBar {
       );
 
   final Vector2 initPosition;
-  double attack = 10;
+  double attack = 6;
 
   @override
   Future<void> onLoad() {
@@ -47,7 +47,7 @@ class Imp extends SimpleEnemy with SimpleCollision, UseLifeBar {
     simpleAttackMelee(
       size: Vector2.all(tileSize * 0.62),
       damage: attack,
-      interval: 300,
+      interval: 600,
       animationRight: EnemySpriteSheet.enemyAttackEffectRight(),
       execute: Sounds.attackEnemyMelee,
     );
